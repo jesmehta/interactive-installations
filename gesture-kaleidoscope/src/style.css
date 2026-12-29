@@ -66,6 +66,21 @@ body.hide-controls #controls {
   color: #eee;
 }
 
+.panel .back {
+  display: inline-block;
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+}
+
+.panel .back:hover,
+.panel .back:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
+
 .panel h1 {
   font-size: 14px;
   font-weight: 600;
